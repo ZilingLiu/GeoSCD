@@ -1,0 +1,5 @@
+# weights, data and results are mounted, not copied into the image
+.git
+src/pretrained
+src/data
+src/results
